@@ -235,6 +235,10 @@ wp-anti-injection/
 - [ ] Testes de integração com `wp-env` cobrindo `Scanner` e `Store`
 - [ ] Assinaturas versionadas em arquivo separado, com IoCs por campanha
 
+## 🧭 Contexto
+
+Plugin criado por mim para uso em produção. Esta versão pública foi revisada e ampliada com assistência de IA (testes, documentação e reforços de segurança).
+
 ---
 
 Desenvolvido por [Lygia Teixeira](https://github.com/lygia-teixeira) · Licença [GPL-2.0-or-later](LICENSE)
